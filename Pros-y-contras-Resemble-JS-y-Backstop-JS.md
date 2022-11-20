@@ -9,7 +9,8 @@
 * Contras
 > 1. Su análisis requiere revisión de todos los resultados obtenidos
 > 2. Puede generar falsos positivos en aplicaciones con información no constante
-> 3. No genera reportes automáticos
+> 3. El informe web no es tan interactivo, es muy sencillo
+
 
 Tomado de https://github.com/rsmbl/Resemble.js/blob/master/README.md
 
