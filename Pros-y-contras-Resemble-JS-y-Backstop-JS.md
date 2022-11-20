@@ -1,10 +1,12 @@
 ## Resemble JS
 
 * Pros
-> 1. Es muy fácil de instalar lo que ahorra mucho de tiempo de adecuación del entorno.
-> 2. Es una herramienta flexible y al estar en Javascript permite mucha libertad para su uso.
-> 3. Es una herramienta 100% Gratuita.
-> 4. Permite identificar de forma visual los resultados obtenidos de la comparación.
+> 1. Permite realizar análisis visual sobre imágenes haciendo uso de JavaScript y HTML 
+> 2. Al estar desarrollado en Javascript permite mucha libertad para su uso
+> 3. Es una herramienta 100% Gratis 
+> 4. Permite que el tiempo de adecuación del entorno sea mínimo porque es fácil de instalar 
+
+
 
 * Contras
 > 1. No genera reportes automáticos, solo los insumos.
