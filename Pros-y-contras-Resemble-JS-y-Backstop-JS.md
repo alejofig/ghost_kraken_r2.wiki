@@ -11,7 +11,7 @@
 > 2. Puede generar falsos positivos en aplicaciones con información no constante
 > 3. No genera reportes automáticos
 
-tomado de https://github.com/rsmbl/Resemble.js/blob/master/README.md
+Tomado de https://github.com/rsmbl/Resemble.js/blob/master/README.md
 
 ## Backstop JS
 
@@ -26,7 +26,7 @@ tomado de https://github.com/rsmbl/Resemble.js/blob/master/README.md
 > 2. Requiere la revisión de un tester para identificar los cambios puntuales entre paginas.
 
 
-tomado de https://github.com/garris/BackstopJS/blob/master/README.md
+Tomado de https://github.com/garris/BackstopJS/blob/master/README.md
 
 
 
