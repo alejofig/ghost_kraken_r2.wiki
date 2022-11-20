@@ -6,11 +6,9 @@
 > 3. Es una herramienta 100% Gratis 
 > 4. Permite que el tiempo de adecuación del entorno sea mínimo porque es fácil de instalar 
 
-
-
 * Contras
 > 1. Su análisis requiere revisión de todos los resultados obtenidos
-> 2. Puede generar falsos positivos en aplicaciones con información no constante, como la sesión de post.
+> 2. Puede generar falsos positivos en aplicaciones con información no constante
 > 3. No genera reportes automáticos
 
 tomado de https://github.com/rsmbl/Resemble.js/blob/master/README.md
@@ -19,13 +17,14 @@ tomado de https://github.com/rsmbl/Resemble.js/blob/master/README.md
 
 * Pros
 > 1. Tiene Informes web interactivos que admiten la aprobación de escenarios y la visualización de registros del navegador generados por cada escenario
-> 2. Es una herramienta muy intuitiva y con una curva de aprendizaje sencilla y rápida.
-> 3. Es una herramienta de open source, por lo cual lo hace económica y sencilla de integrar a los proyectos.
-> 4. Mediante una forma muy gráfica, permite identificar los cambios entre las paginas web asignadas en el archivo de configuración.
+> 2. Permite generar reportes de comparación sobre una aplicación web haciendo uso de JavaScript y HTML
+> 3. Uso de Docker para realizar pruebas en diferentes entornos lo que permite que un problema desaparezca renderizándolo en un contenedor BackstopJS Docker 
+> 4. Es una herramienta de open source que permite la integración con otros proyectos.
 
 * Contras
-> 1. Requiere la revisión de un tester para identificar los cambios puntuales entre paginas.
-> 2. Los resultados no son tan intuitivos o sencillos de identificar ya que se resalta en un color purpura muy fuerte la zona donde se presenta la  diferencia, no brindando mayor información que el resalte de la zona.
+> 1. En diferentes entornos puede representar la misma página web de formas ligeramente diferentes, en particular con los textos
+> 2. Requiere la revisión de un tester para identificar los cambios puntuales entre paginas.
+
 
 tomado de https://github.com/garris/BackstopJS/blob/master/README.md
 
